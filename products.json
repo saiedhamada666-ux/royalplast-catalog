@@ -9041,6 +9041,163 @@
       ],
       "name": "Glass jar",
       "code": "RP-254"
+    },
+    {
+      "hq": false,
+      "matte": false,
+      "extra": [],
+      "nospec": false,
+      "hidden": false,
+      "caps": [
+        {
+          "k": "airless",
+          "ar": "إيرليس",
+          "en": "Airless"
+        }
+      ],
+      "necks": [],
+      "id": 255,
+      "cat": "bottle",
+      "sizes": [
+        {
+          "v": 50,
+          "u": "ML"
+        }
+      ],
+      "colors": [
+        "w",
+        "k"
+      ],
+      "imgs": [
+        "n021"
+      ],
+      "name": "Airless",
+      "code": "RP-255"
+    },
+    {
+      "hq": false,
+      "matte": false,
+      "extra": [],
+      "nospec": false,
+      "hidden": false,
+      "caps": [
+        {
+          "k": "airless",
+          "ar": "إيرليس",
+          "en": "Airless"
+        }
+      ],
+      "necks": [],
+      "id": 256,
+      "cat": "bottle",
+      "sizes": [
+        {
+          "v": 30,
+          "u": "ML"
+        }
+      ],
+      "colors": [
+        "w"
+      ],
+      "imgs": [
+        "n022"
+      ],
+      "name": "Airless",
+      "code": "RP-256"
+    },
+    {
+      "hq": false,
+      "matte": false,
+      "extra": [],
+      "nospec": false,
+      "hidden": false,
+      "caps": [
+        {
+          "k": "dropper",
+          "ar": "قطارة",
+          "en": "Dropper"
+        }
+      ],
+      "necks": [],
+      "id": 257,
+      "cat": "bottle",
+      "sizes": [
+        {
+          "v": 30,
+          "u": "ML"
+        }
+      ],
+      "colors": [
+        "c"
+      ],
+      "imgs": [
+        "n023"
+      ],
+      "name": "Glass Dropper",
+      "code": "RP-257"
+    },
+    {
+      "hq": false,
+      "matte": false,
+      "extra": [],
+      "nospec": false,
+      "hidden": false,
+      "caps": [],
+      "necks": [],
+      "id": 258,
+      "cat": "bottle",
+      "sizes": [
+        {
+          "v": 10,
+          "u": "ML"
+        }
+      ],
+      "colors": [
+        "k",
+        "w"
+      ],
+      "imgs": [
+        "n024"
+      ],
+      "name": "Mascara",
+      "code": "RP-258"
+    },
+    {
+      "hq": false,
+      "matte": false,
+      "extra": [],
+      "nospec": false,
+      "hidden": false,
+      "caps": [
+        {
+          "k": "foam",
+          "ar": "بامب فوم",
+          "en": "Foam Pump"
+        }
+      ],
+      "necks": [
+        42
+      ],
+      "id": 259,
+      "cat": "bottle",
+      "sizes": [
+        {
+          "v": 150,
+          "u": "ML"
+        },
+        {
+          "v": 200,
+          "u": "ML"
+        }
+      ],
+      "colors": [
+        "k"
+      ],
+      "imgs": [
+        "n025"
+      ],
+      "name": "Foam Pump",
+      "code": "RP-259"
     }
   ]
 }
